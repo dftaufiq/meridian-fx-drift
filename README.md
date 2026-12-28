@@ -1,8 +1,8 @@
 # Meridian FX Drift
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Node](https://img.shields.io/badge/sandbox-Node%2022-brightgreen.svg)](main.ts)
-[![Bounty](https://img.shields.io/badge/make.fun-predicted--forex--week--01-blue.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![make.fun bounty](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/dftaufiq/meridian-fx-drift/rank.svg)](https://make.fun/bounty/predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/dftaufiq/meridian-fx-drift/reward.svg)](https://make.fun/bounty/predicted-forex-week-01)
 
 Live paper forex bot for the make.fun bounty
 [Race a live forex bot on predicted.gg for a week](https://make.fun/bounty/predicted-forex-week-01),
@@ -19,7 +19,7 @@ one, so the bot aims for steady, small, diversified gains:
   USD-JPY on Massive FX).
 - 12h and 3d momentum must agree in sign before a pair is traded; size
   scales with the 12h move, capped at 0.45x equity per pair and 2.4x
-  gross. Single order slices stay under 18% of equity.
+  gross. Single order slices stay under 9% of equity.
 - Daily brake: down more than 1.2% inside one forex split (17:00 New York
   boundary) means flatten and stay flat until the next split.
 - Flat into the year-end market close and flat before the deadline; no
