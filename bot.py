@@ -7,7 +7,7 @@ negative split is punished hard):
 - Signal: 12h and 3d momentum must agree in sign; position sized by the
   12h move, capped per pair. No agreement -> flat in that pair.
 - Gross exposure cap 2.4x equity, per-pair cap 0.45x, single order slice
-  <= 18% of equity (venue cap is 25%).
+  <= 9% of equity (venue cap is 25%).
 - Daily brake: if equity falls >1.2% inside one forex split (17:00 NY
   boundary), flatten and stay flat until the next split.
 - Flat into the year-end close (from 31 Dec 20:00 UTC until the market
@@ -40,7 +40,7 @@ PAIRS = [
 ]
 GROSS_CAP = 2.4
 PAIR_CAP = 0.45
-SLICE = 0.18
+SLICE = 0.09  # smaller execution slices: gentler fills in thin year-end liquidity
 BRAKE = 0.012
 REBALANCE_BAND = 0.08  # only trade when target differs by >8% of equity
 LOOP_SECONDS = 900
